@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SONNY The Dino Tamagotchi</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background-image: url('https://cdn.glitch.global/acf1fe96-84ac-4d61-96e6-f7e9d078f94b/jungle.jpg?v=1700123572310'); 
+      background-size: cover; 
+      background-repeat: no-repeat;
+    }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>SONNY The Dino Tamagotchi</h1>
+  </header>
+
+  <main>
+    <section class="pet-image-container">
+      <img class="pet-image" src="https://cdn.glitch.global/acf1fe96-84ac-4d61-96e6-f7e9d078f94b/dinogutchi_2-removebg-preview.png?v=1700123770205">
+    </section>
+    <section class="dashboard">
+      <div>Name: <strong><span class="name"></span></strong></div>
+      <div>Weight: <strong><span class="weight"></span> kg</strong></div>
+      <div>Happiness: <strong><span class="happiness"></span> roars (per min)</strong></div>
+      <div>Hunger: <strong><span class="hunger"></span></strong></div>
+      <div class="button-container">
+        <button class="treat-button">Feed</button>
+        <button class="play-button">Play</button>
+        <button class="exercise-button">Exercise</button>
+        <button class="custom-button">Adventure</button>
+      </div>
+      <div class="notification"></div>
+    </section>
+  </main>
+</body>
+</html>
