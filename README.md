@@ -1,37 +1,20 @@
-Welcome to Glitch
-=================
+# SONNY The Dino Tamagotchi
 
-Click `Show` in the header to see your app live. Updates to your code will instantly deploy and update live.
+An interactive virtual pet game where you care for SONNY the dinosaur.  
+Players can feed, play, exercise, and take SONNY on adventures while managing stats.
 
-**Glitch** is the friendly community where you'll build the app of your dreams. Glitch lets you instantly create, remix, edit, and host an app, bot or site, and you can invite collaborators or helpers to simultaneously edit code with you.
+## Features
+- Real-time stat tracking (Weight, Happiness, Hunger)
+- Buttons to interact with the pet: Feed, Play, Exercise, Adventure
+- DOM manipulation to update stats dynamically
+- Themed UI and character display
 
-Find out more [about Glitch](https://glitch.com/about).
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript (DOM manipulation)
 
-
-Your Project
-------------
-
-### ← README.md
-
-That's this file, where you can tell people what your cool website does and how you built it.
-
-### ← index.html
-
-Where you'll write the content of your website. 
-
-### ← style.css
-
-CSS files add styling rules to your content.
-
-### ← script.js
-
-If you're feeling fancy you can add interactivity to your site with JavaScript.
-
-### ← assets
-
-Drag in `assets`, like images or music, to add them to your project
-
-Made by [Fog Creek](https://fogcreek.com/)
--------------------
+## Live Demo
+[Play SONNY The Dino Tamagotchi](https://sonnykh.github.io/cit384_Project2/)
 
 \ ゜o゜)ノ
